@@ -164,7 +164,7 @@ services:
       retries: 30
 
   grafana:
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.3.2
     environment:
       # Read-only without a login, so the links from make demo just open; admin/admin edits.
       GF_AUTH_ANONYMOUS_ENABLED: "true"
