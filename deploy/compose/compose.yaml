@@ -154,7 +154,7 @@ services:
   # Observability (SPEC §8): Prometheus scrapes ingest, dispatch and the plant-agent, Grafana opens
   # on the provisioned "Dispatch overview", Jaeger keeps traces in memory.
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     volumes: ["./prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
     networks: [default, edge]
     ports: ["127.0.0.1:9090:9090"]
